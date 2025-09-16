@@ -1,0 +1,143 @@
+Waiting for connection from debug service on Chrome...             13,8s
+This app is linked to the debug service: ws://127.0.0.1:49799/lr83TATUufo=/ws
+Debug service listening on ws://127.0.0.1:49799/lr83TATUufo=/ws
+
+Flutter run key commands.
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on Chrome is available at: http://127.0.0.1:49799/lr83TATUufo=
+The Flutter DevTools debugger and profiler on Chrome is available at: http://127.0.0.1:9101?uri=http://127.0.0.1:49799/lr83TATUufo=
+Could not find a set of Noto fonts to display all missing characters. Please add a font asset for the missing characters. See: https://flutter.dev/docs/cookbook/design/fonts
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following JSNoSuchMethodError was thrown building GoogleMap(dirty, dependencies:
+[Directionality], state: _GoogleMapState#b1e58):
+TypeError: Cannot read properties of undefined (reading 'maps')
+
+The relevant error-causing widget was:
+  GoogleMap
+  GoogleMap:file:///C:/Users/Ricardo/Desktop/TCCAPP/tcc_bus_app_v1/lib/admin/route_editor_screen.dart:180:22
+
+When the exception was thrown, this was the stack:
+package:google_maps_flutter_web/src/convert.dart 122:30                           _gmapTypeIDForPluginType
+package:google_maps_flutter_web/src/convert.dart 61:25                            _configurationAndStyleToGmapsOptions
+package:google_maps_flutter_web/src/google_maps_controller.dart 218:32            init
+package:google_maps_flutter_web/src/google_maps_flutter_web.dart 345:47           <fn>
+package:google_maps_flutter_web/src/google_maps_flutter_web.dart 345:47           buildViewWithConfiguration
+package:google_maps_flutter/src/google_map.dart 382:47                            build
+package:flutter/src/widgets/framework.dart 5823:27                                build
+package:flutter/src/widgets/framework.dart 5715:15                                performRebuild
+package:flutter/src/widgets/framework.dart 5874:11                                performRebuild
+package:flutter/src/widgets/framework.dart 5427:7                                 rebuild
+package:flutter/src/widgets/framework.dart 5697:5                                 [_firstBuild]
+package:flutter/src/widgets/framework.dart 5865:11                                [_firstBuild]
+package:flutter/src/widgets/framework.dart 5691:5                                 mount
+...     Normal element mounting (4 frames)
+package:flutter/src/widgets/framework.dart 4539:15                                inflateWidget
+package:flutter/src/widgets/framework.dart 7159:36                                inflateWidget
+package:flutter/src/widgets/framework.dart 7175:32                                mount
+...     Normal element mounting (138 frames)
+package:flutter/src/widgets/framework.dart 4539:15                                inflateWidget
+package:flutter/src/widgets/framework.dart 7159:36                                inflateWidget
+package:flutter/src/widgets/framework.dart 7175:32                                mount
+...     Normal element mounting (340 frames)
+package:flutter/src/widgets/framework.dart 4539:15                                inflateWidget
+package:flutter/src/widgets/framework.dart 7159:36                                inflateWidget
+package:flutter/src/widgets/framework.dart 4004:18                                updateChild
+package:flutter/src/widgets/framework.dart 4201:11                                updateChildren
+package:flutter/src/widgets/framework.dart 7192:17                                update
+package:flutter/src/widgets/framework.dart 3982:14                                updateChild
+package:flutter/src/widgets/framework.dart 5738:16                                performRebuild
+package:flutter/src/widgets/framework.dart 5874:11                                performRebuild
+package:flutter/src/widgets/framework.dart 5427:7                                 rebuild
+package:flutter/src/widgets/framework.dart 5899:5                                 update
+package:flutter/src/widgets/framework.dart 3982:14                                updateChild
+package:flutter/src/widgets/framework.dart 5738:16                                performRebuild
+package:flutter/src/widgets/framework.dart 5427:7                                 rebuild
+package:flutter/src/widgets/framework.dart 6041:5                                 update
+package:flutter/src/widgets/framework.dart 3982:14                                updateChild
+package:flutter/src/widgets/framework.dart 5738:16                                performRebuild
+package:flutter/src/widgets/framework.dart 5427:7                                 rebuild
+package:flutter/src/widgets/framework.dart 6041:5                                 update
+package:flutter/src/widgets/inherited_notifier.dart 108:11                        update
+package:flutter/src/widgets/framework.dart 3982:14                                updateChild
+package:flutter/src/widgets/framework.dart 5738:16                                performRebuild
+package:flutter/src/widgets/framework.dart 5874:11                                performRebuild
+package:flutter/src/widgets/framework.dart 5427:7                                 rebuild
+package:flutter/src/widgets/framework.dart 5899:5                                 update
+package:flutter/src/widgets/framework.dart 3982:14                                updateChild
+package:flutter/src/widgets/framework.dart 5738:16                                performRebuild
+package:flutter/src/widgets/framework.dart 5427:7                                 rebuild
+package:flutter/src/widgets/framework.dart 6041:5                                 update
+package:flutter/src/widgets/inherited_notifier.dart 108:11                        update
+package:flutter/src/widgets/framework.dart 3982:14                                updateChild
+package:flutter/src/widgets/framework.dart 5738:16                                performRebuild
+package:flutter/src/widgets/framework.dart 5874:11                                performRebuild
+package:flutter/src/widgets/framework.dart 5427:7                                 rebuild
+package:flutter/src/widgets/framework.dart 5899:5                                 update
+package:flutter/src/widgets/framework.dart 3982:14                                updateChild
+package:flutter/src/widgets/framework.dart 5738:16                                performRebuild
+package:flutter/src/widgets/framework.dart 5874:11                                performRebuild
+package:flutter/src/widgets/framework.dart 5427:7                                 rebuild
+package:flutter/src/widgets/framework.dart 5899:5                                 update
+package:flutter/src/widgets/framework.dart 3982:14                                updateChild
+package:flutter/src/widgets/framework.dart 7015:14                                update
+package:flutter/src/widgets/framework.dart 3982:14                                updateChild
+package:flutter/src/widgets/framework.dart 7015:14                                update
+package:flutter/src/widgets/framework.dart 3982:14                                updateChild
+package:flutter/src/widgets/framework.dart 5738:16                                performRebuild
+package:flutter/src/widgets/framework.dart 5427:7                                 rebuild
+package:flutter/src/widgets/framework.dart 6041:5                                 update
+package:flutter/src/widgets/framework.dart 3982:14                                updateChild
+package:flutter/src/widgets/framework.dart 5738:16                                performRebuild
+package:flutter/src/widgets/framework.dart 5427:7                                 rebuild
+package:flutter/src/widgets/framework.dart 6041:5                                 update
+package:flutter/src/widgets/framework.dart 3982:14                                updateChild
+package:flutter/src/widgets/framework.dart 5738:16                                performRebuild
+package:flutter/src/widgets/framework.dart 5874:11                                performRebuild
+package:flutter/src/widgets/framework.dart 5427:7                                 rebuild
+package:flutter/src/widgets/framework.dart 2694:14                                [_tryRebuild]
+package:flutter/src/widgets/framework.dart 2752:11                                [_flushDirtyElements]
+package:flutter/src/widgets/framework.dart 3056:17                                buildScope
+package:flutter/src/widgets/binding.dart 1240:9                                   drawFrame
+package:flutter/src/rendering/binding.dart 495:5                                  [_handlePersistentFrameCallback]
+dart-sdk/lib/_internal/js_dev_runtime/private/ddc_runtime/operations.dart 117:77  tear
+package:flutter/src/scheduler/binding.dart 1438:7                                 [_invokeFrameCallback]
+package:flutter/src/scheduler/binding.dart 1351:9                                 handleDrawFrame
+package:flutter/src/scheduler/binding.dart 1204:5                                 [_handleDrawFrame]
+dart-sdk/lib/_internal/js_dev_runtime/private/ddc_runtime/operations.dart 117:77  tear
+lib/_engine/engine/platform_dispatcher.dart 1312:5                                invoke
+lib/_engine/engine/platform_dispatcher.dart 255:5                                 invokeOnDrawFrame
+lib/_engine/engine/frame_service.dart 189:32                                      [_renderFrame]
+lib/_engine/engine/frame_service.dart 101:9                                       <fn>
+dart-sdk/lib/async/zone.dart 1849:54                                              runUnary
+dart-sdk/lib/async/zone.dart 1804:26                                              <fn>
+dart-sdk/lib/_internal/js_dev_runtime/patch/js_allow_interop_patch.dart 224:27    _callDartFunctionFast1
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+RethrownDartError: XMLHttpRequest error.
+    dart-sdk/lib/_internal/js_dev_runtime/patch/core_patch.dart 748:28                get current
+package:http/src/browser_client.dart 81:22                                        <fn>
+dart-sdk/lib/async/zone.dart 1849:54                                              runUnary
+dart-sdk/lib/async/future_impl.dart 224:18                                        handleValue
+dart-sdk/lib/async/future_impl.dart 951:44                                        handleValueCallback
+dart-sdk/lib/async/future_impl.dart 980:13                                        _propagateToListeners
+dart-sdk/lib/async/future_impl.dart 714:7                                         [_complete]
+dart-sdk/lib/async/stream_pipe.dart 72:11                                         _cancelAndValue
+dart-sdk/lib/async/stream.dart 1659:7                                             <fn>
+dart-sdk/lib/_internal/js_dev_runtime/private/ddc_runtime/operations.dart 645:37  _checkAndCall
+dart-sdk/lib/_internal/js_dev_runtime/private/profile.dart 117:39                 dcall
+dart-sdk/lib/html/dart2js/html_dart2js.dart 38182:62                              <fn>
+
+
+dart-sdk/lib/_internal/js_dev_runtime/private/ddc_runtime/errors.dart 299:10      createErrorWithStack
+dart-sdk/lib/_internal/js_dev_runtime/private/profile.dart 117:39                 _throw
+dart-sdk/lib/core/errors.dart 120:5                                               throwWithStackTrace
+dart-sdk/lib/async/zone.dart 1512:11                                              callback
+dart-sdk/lib/async/schedule_microtask.dart 40:11                                  _microtaskLoop
+dart-sdk/lib/async/schedule_microtask.dart 49:5                                   _startMicrotaskLoop
+dart-sdk/lib/_internal/js_dev_runtime/private/ddc_runtime/operations.dart 117:77  tear
+dart-sdk/lib/_internal/js_dev_runtime/patch/async_patch.dart 186:7                <fn>
